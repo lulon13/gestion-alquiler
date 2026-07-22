@@ -1,4 +1,4 @@
-# 🚗 Sistema de Gestión de Alquiler de Vehículos
+#  Sistema de Gestión de Alquiler de Vehículos
 
 Proyecto final — Unidad #3: Despliegue e integración con Backend.
 
